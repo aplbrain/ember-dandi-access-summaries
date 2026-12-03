@@ -3,7 +3,7 @@ sub-01/ses-h264high444/beh/sub-01_ses-h264high444_video.mp4	7304190	5	4	1
 sub-01/ses-goplong/beh/sub-01_ses-goplong_video.json	3031	7	7	0
 sub-01/ses-ffv1lossless/beh/sub-01_ses-ffv1lossless_video.json	2364	6	6	0
 sub-01/ses-gopshort/beh/sub-01_ses-gopshort_video.json	2145	5	5	0
-sub-01/ses-quicktime/beh/sub-01_ses-quicktime_video.mov	3517268	2	2	0
+sub-01/ses-quicktime/beh/sub-01_ses-quicktime_video.mov	5275902	3	3	0
 sub-01/ses-richtags/beh/sub-01_ses-richtags_video.mp4	3517395	3	2	1
 sub-01/ses-videoonly/beh/sub-01_ses-videoonly_video.mp4	1892086	2	2	0
 sub-01/ses-vfr/beh/sub-01_ses-vfr_video.json	2682	6	6	0
@@ -14,7 +14,7 @@ sub-01/ses-reference/beh/sub-01_ses-reference_video.json	5088	12	12	0
 sub-01/ses-gopshort/beh/sub-01_ses-gopshort_video.mp4	4311374	2	2	0
 sub-01/ses-h264baseline/beh/sub-01_ses-h264baseline_video.mp4	11215310	5	4	1
 sub-01/ses-allintra/beh/sub-01_ses-allintra_video.mp4	43248440	6	1	3
-sub-01/ses-quicktime/beh/sub-01_ses-quicktime_video.json	5137	11	11	0
+sub-01/ses-quicktime/beh/sub-01_ses-quicktime_video.json	5604	12	12	0
 sub-01/ses-bframes8/beh/sub-01_ses-bframes8_video.json	3720	8	8	0
 sub-01/ses-matroska/beh/sub-01_ses-matroska_video.mkv	6892368	4	3	1
 sub-01/ses-fragmented/beh/sub-01_ses-fragmented_video.mp4	6157907	5	2	1
@@ -33,9 +33,9 @@ sub-01/ses-ffv1lossless/beh/sub-01_ses-ffv1lossless_video.mkv	39817182	4	2	1
 sub-01/ses-vp8/beh/sub-01_ses-vp8_video.json	2040	5	5	0
 sub-01/ses-mjpeg/beh/sub-01_ses-mjpeg_video.json	2155	5	5	0
 sub-01/ses-avimpeg4/beh/sub-01_ses-avimpeg4_video.json	1965	5	5	0
-sub-01/ses-original/beh/sub-01_ses-original_video.json	22100	52	52	0
+sub-01/ses-original/beh/sub-01_ses-original_video.json	26350	62	62	0
 sub-01/ses-rotated90/beh/sub-01_ses-rotated90_video.mp4	3516830	2	2	0
-sub-01/ses-cbr800k/beh/sub-01_ses-cbr800k_video.mp4	28780144	4	4	0
+sub-01/ses-cbr800k/beh/sub-01_ses-cbr800k_video.mp4	35975180	5	5	0
 sub-01/ses-starved150k/beh/sub-01_ses-starved150k_video.json	2754	6	6	0
 sub-01/ses-webmvp9/beh/sub-01_ses-webmvp9_video.json	3488	8	8	0
 sub-01/ses-goplong/beh/sub-01_ses-goplong_video.mp4	2350128	3	2	1
@@ -51,10 +51,10 @@ sub-01/ses-richtags/beh/sub-01_ses-richtags_video.json	2891	7	7	0
 sub-01/ses-fragmented/beh/sub-01_ses-fragmented_video.json	2652	6	6	0
 sub-01/ses-starved150k/beh/sub-01_ses-starved150k_video.mp4	4070382	2	2	0
 sub-01/ses-h264high10/beh/sub-01_ses-h264high10_video.mp4	3453118	2	2	0
-sub-01/ses-original/beh/sub-01_ses-original_video.m4v	558459797	75	73	2
+sub-01/ses-original/beh/sub-01_ses-original_video.m4v	611287075	82	80	2
 sub-01/ses-avimpeg4/beh/sub-01_ses-avimpeg4_video.avi	6154824	2	2	0
 sub-01/ses-mjpeg/beh/sub-01_ses-mjpeg_video.mov	50745956	5	1	1
-dataset_description.json	526200	63	61	1
+dataset_description.json	621009	74	72	1
 sub-01/ses-h264baseline/beh/sub-01_ses-h264baseline_video.json	4383	9	9	0
 sub-01/ses-videoonly/beh/sub-01_ses-videoonly_video.json	2334	6	6	0
 sub-01/ses-vfr/beh/sub-01_ses-vfr_video.mp4	1466888	2	2	0

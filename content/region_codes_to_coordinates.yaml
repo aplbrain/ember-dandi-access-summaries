@@ -37,6 +37,9 @@ CHN/BJ:
 CHN/HN:
   latitude: 27.6667
   longitude: 111.712
+CHN/YN:
+  latitude: 24.4603
+  longitude: 101.661
 CRI/SJ:
   latitude: 9.6037
   longitude: -84.0105
@@ -100,6 +103,10 @@ GCP/us-west4:
 GitHub:
   latitude: null
   longitude: null
+HKG/HCW: &id001
+  latitude: 22.4488
+  longitude: 114.0978
+HKG/NKT: *id001
 IND:
   latitude: 22.6869
   longitude: 79.3581
@@ -136,6 +143,9 @@ ITA/88:
 JPN/23:
   latitude: 34.9973
   longitude: 137.214
+JPN/27:
+  latitude: 34.5993
+  longitude: 135.519
 KOR/30:
   latitude: 36.3563
   longitude: 127.401
@@ -145,28 +155,43 @@ LUX/LU:
 MAC:
   latitude: 22.1297
   longitude: 113.556
-MEX: &id001
+MEX: &id002
   latitude: 23.92
   longitude: -102.2894
-MEX/CMX: *id001
+MEX/CMX: *id002
 MEX/SON:
   latitude: 29.5293
   longitude: -110.485
 MEX/YUC:
   latitude: 20.663
   longitude: -88.9836
+MMR/06:
+  latitude: 17.1117
+  longitude: 96.111
+MYS/14:
+  latitude: 3.1384
+  longitude: 101.698
 NLD/GE:
   latitude: 52.0635
   longitude: 5.96
+ROU:
+  latitude: 45.7332
+  longitude: 24.9726
 RUS:
   latitude: 58.2494
   longitude: 44.6865
+SGP:
+  latitude: 1.3666
+  longitude: 103.8169
 SWE:
   latitude: 65.8592
   longitude: 19.0171
 SWE/AB:
   latitude: 59.3659
   longitude: 17.8652
+TWN/TPE:
+  latitude: 25.0904
+  longitude: 121.559
 USA:
   latitude: 39.5385
   longitude: -97.4826
@@ -227,6 +252,9 @@ USA/TN:
 USA/TX:
   latitude: 31.131
   longitude: -98.7607
+USA/UT:
+  latitude: 39.5007
+  longitude: -111.544
 USA/VA:
   latitude: 37.7403
   longitude: -78.2431
