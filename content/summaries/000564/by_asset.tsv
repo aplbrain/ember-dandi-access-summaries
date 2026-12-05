@@ -1,5 +1,5 @@
 asset_path	bytes_sent	number_of_requests	number_of_downloads	number_of_views
-JovialSwallow/1096442159.annotation.pkt	3686267	1339	1339	0
+JovialSwallow/1096442159.annotation.pkt	3689020	1340	1340	0
 JovialSwallow/84218158.tracking.pkt	50185252	26	26	0
 JovialSwallow/689840236.mp4	410108689	39	15	8
 NiftyGoldfinch/1931209561.mp4	3699131929	95	17	8
@@ -137,7 +137,7 @@ DeliriousFly/1111879570.slp	478010234	32	15	6
 SparklingTapir/432830442.mp4	1816849463	68	15	8
 CautiousGiraffe/1729143180.mp4	2709228678	94	15	6
 TranquilPanther/675356666.annotation.pkt	128280	30	30	0
-AdaptableSnail/1032740973.mp4	4602841327	255	23	26
+AdaptableSnail/1032740973.mp4	4638013158	262	23	28
 BoisterousParrot/402963089.mp4	5763765784	177	16	9
 CautiousGiraffe/67641180.annotation.pkt	135030	30	30	0
 JovialSwallow/1337647037.mp4	467841102	40	16	8
@@ -151,7 +151,7 @@ DeliriousFly/1078431724.annotation.pkt	133152	32	32	0
 SparklingTapir/1395239673.mp4	109063239	33	16	6
 SparklingTapir/606764826.slp	41742463	17	16	1
 PleasantMeerkat/1177059156.mp4	30935487723	686	14	14
-AdaptableSnail/1032740973.tracking.pkt	786868496	38	33	2
+AdaptableSnail/1032740973.tracking.pkt	810743657	39	34	2
 GroovyShrew/1194163628.annotation.pkt	203665	35	35	0
 GroovyShrew/425222387.annotation.pkt	199954	34	33	1
 TranquilPanther/1557355665.tracking.pkt	80908668	25	25	0
@@ -281,7 +281,7 @@ GroovyShrew/768075914.slp	134989593	19	14	4
 SparklingTapir/1679653818.slp	25997104	16	15	1
 CautiousGiraffe/265592701.tracking.pkt	59912038	27	27	0
 SparklingTapir/817781687.mp4	102413138	33	17	5
-DeliriousFly/1018871017.mp4	972097605	73	21	13
+DeliriousFly/1018871017.mp4	1102027649	85	23	17
 SparklingTapir/1264225733.mp4	247971023	35	15	7
 TranquilPanther/1979655353.tracking.pkt	170182008	26	26	0
 BoisterousParrot/2029532759.slp	3472204907	116	13	5
@@ -590,7 +590,7 @@ ReflectiveManatee/1977236166.slp	131924080	17	15	2
 TranquilPanther/1335132840.slp	396546664	24	13	5
 PleasantMeerkat/1396183780.slp	242012004	20	14	4
 ReflectiveManatee/2068280177.tracking.pkt	83329560	27	27	0
-InvincibleJellyfish/1624285452.mp4	9148542475	257	14	15
+InvincibleJellyfish/1624285452.mp4	9749698565	258	15	15
 NiftyGoldfinch/2103620137.mp4	12161724864	278	15	12
 GroovyShrew/1205169652.mp4	10022573659	209	17	9
 PleasantMeerkat/1764362932.tracking.pkt	120244475	25	25	0
@@ -655,7 +655,7 @@ SparklingTapir/1772737271.tracking.pkt	19417100	25	25	0
 InvincibleJellyfish/2120950784.annotation.pkt	156806	37	37	0
 BoisterousParrot/780016864.annotation.pkt	119748	34	34	0
 JovialSwallow/202997970.tracking.pkt	47541438	27	27	0
-DeliriousFly/1078431724.slp	349186184	26	16	4
+DeliriousFly/1078431724.slp	370601908	27	17	4
 TranquilPanther/987255737.mp4	1166352247	43	16	4
 SparklingTapir/385126201.annotation.pkt	106976	32	32	0
 ElegantMink/1989117401.tracking.pkt	134433840	31	29	1
@@ -683,7 +683,7 @@ InvincibleJellyfish/1613426084.tracking.pkt	105709910	33	30	1
 PleasantMeerkat/1523196233.tracking.pkt	125983925	25	25	0
 GroovyShrew/2101706406.tracking.pkt	80125724	29	29	0
 JovialSwallow/1337647037.tracking.pkt	53523120	28	28	0
-InvincibleJellyfish/663682885.mp4	8463227586	259	14	14
+InvincibleJellyfish/663682885.mp4	9015168084	260	15	14
 BoisterousParrot/1184291605.tracking.pkt	2176739896	75	27	3
 JovialSwallow/2121118582.tracking.pkt	61735744	32	32	0
 UppityFerret/1610683375.annotation.pkt	149193	33	32	1
@@ -721,7 +721,7 @@ SparklingTapir/1497516919.tracking.pkt	20271836	26	26	0
 DeliriousFly/1583001170.tracking.pkt	91926873	27	27	0
 JovialSwallow/4596489.tracking.pkt	50730602	26	26	0
 PleasantMeerkat/331245147.mp4	30916329080	685	14	14
-InvincibleJellyfish/911333935.mp4	8957698869	238	15	12
+InvincibleJellyfish/911333935.mp4	9036242989	244	15	13
 PleasantMeerkat/1100416981.annotation.pkt	105888	32	32	0
 DeliriousFly/766511101.tracking.pkt	86930580	30	29	1
 UppityFerret/2104375029.tracking.pkt	143891124	26	26	0
@@ -752,7 +752,7 @@ LyricalHare/906127418.slp	245596518	20	14	4
 InvincibleJellyfish/1737795006.annotation.pkt	157768	37	36	1
 InvincibleJellyfish/2071866786.tracking.pkt	99184553	29	29	0
 JovialSwallow/197087697.tracking.pkt	50533860	26	26	0
-labs.csv	391422	89	89	0
+labs.csv	409014	93	93	0
 SparklingTapir/413085535.annotation.pkt	107552	32	32	0
 InvincibleJellyfish/1739671883.slp	190200264	24	18	4
 PleasantMeerkat/1084271203.mp4	29143718660	729	13	16
@@ -900,7 +900,7 @@ JovialSwallow/670490764.slp	83156520	18	16	2
 JovialSwallow/1098020586.mp4	462960358	47	16	9
 LyricalHare/145951819.tracking.pkt	156713616	27	27	0
 JovialSwallow/2062182880.annotation.pkt	126480	31	31	0
-README.md	1447872	96	96	0
+README.md	1508200	100	100	0
 SparklingTapir/606764826.annotation.pkt	108672	32	32	0
 UppityFerret/2757522.mp4	754918293	48	17	8
 NiftyGoldfinch/1820433851.annotation.pkt	480828	34	34	0
@@ -952,7 +952,7 @@ InvincibleJellyfish/1574549259.annotation.pkt	144781	37	37	0
 DeliriousFly/1018871017.slp	362586585	35	15	6
 NiftyGoldfinch/1513168421.slp	242316174	24	14	4
 JovialSwallow/326963499.annotation.pkt	120125	31	31	0
-ElegantMink/1045757672.mp4	1698240055	75	18	9
+ElegantMink/1045757672.mp4	1776037035	87	18	10
 SparklingTapir/2018930670.slp	27172656	16	15	1
 SparklingTapir/1517321425.tracking.pkt	19387080	25	25	0
 SparklingTapir/51087861.annotation.pkt	110781	33	33	0
@@ -1000,7 +1000,7 @@ JovialSwallow/1562272988.slp	84694680	18	16	2
 SparklingTapir/1159733411.slp	27468719	17	16	1
 GroovyShrew/1114565530.annotation.pkt	210521	31	31	0
 DeliriousFly/2096394259.tracking.pkt	263465726	28	26	1
-PleasantMeerkat/812480705.annotation.pkt	103440	30	30	0
+PleasantMeerkat/812480705.annotation.pkt	106888	31	31	0
 LyricalHare/801096684.mp4	1150465236	57	16	9
 UppityFerret/659002593.mp4	621541955	71	17	12
 SparklingTapir/1981250306.annotation.pkt	123488	34	34	0
@@ -1044,7 +1044,7 @@ UppityFerret/203484552.tracking.pkt	154778344	28	28	0
 SparklingTapir/1264225733.slp	173328404	22	15	4
 JovialSwallow/821473511.mp4	823890245	50	15	8
 JovialSwallow/922188635.annotation.pkt	125248	32	32	0
-CautiousGiraffe/1162317730.mp4	2996344225	160	17	12
+CautiousGiraffe/1162317730.mp4	3172727584	164	18	13
 JovialSwallow/962830984.slp	79626416	17	15	2
 AdaptableSnail/1212811043.mp4	4123549220	145	17	13
 SparklingTapir/242218938.mp4	100264270	32	16	5
@@ -1107,7 +1107,7 @@ ReflectiveManatee/1458170545.mp4	3722369723	154	16	12
 ReflectiveManatee/2115562740.tracking.pkt	83502252	27	27	0
 DeliriousFly/57706568.annotation.pkt	119328	32	32	0
 InvincibleJellyfish/395110588.mp4	9479840626	234	16	12
-PleasantMeerkat/812480705.mp4	31013777078	788	14	14
+PleasantMeerkat/812480705.mp4	31075614049	806	14	15
 UppityFerret/50183736.mp4	814394184	49	17	8
 TranquilPanther/1211747180.slp	652587402	31	13	4
 InvincibleJellyfish/1792494407.annotation.pkt	148668	39	38	1
@@ -1163,7 +1163,7 @@ DeliriousFly/694584937.slp	468362638	26	14	3
 InvincibleJellyfish/148382937.annotation.pkt	148572	36	36	0
 GroovyShrew/541525662.annotation.pkt	209616	33	33	0
 UppityFerret/86824777.slp	229362776	21	15	3
-ElegantMink/182470522.mp4	1812472471	75	17	8
+ElegantMink/182470522.mp4	1856765190	80	17	9
 JovialSwallow/231479039.mp4	493661141	42	16	8
 LyricalHare/1300539709.mp4	1167404409	55	17	11
 CautiousGiraffe/684541933.mp4	3174103310	92	17	7
@@ -1317,7 +1317,7 @@ JovialSwallow/24807360.slp	83423322	18	16	2
 TranquilPanther/477037938.annotation.pkt	175170	30	30	0
 PleasantMeerkat/1350372183.annotation.pkt	98490	30	30	0
 InvincibleJellyfish/262394522.slp	175971001	22	17	2
-InvincibleJellyfish/1575593225.mp4	8947585529	236	15	11
+InvincibleJellyfish/1575593225.mp4	9499543584	237	16	11
 SparklingTapir/1580642046.annotation.pkt	101220	30	30	0
 TranquilPanther/1979655353.mp4	3221211755	97	16	10
 ReflectiveManatee/824843270.slp	136907136	19	14	4
@@ -1538,7 +1538,7 @@ ReflectiveManatee/1977236166.annotation.pkt	140250	33	33	0
 UppityFerret/2757522.annotation.pkt	143913	33	33	0
 ReflectiveManatee/920161729.annotation.pkt	132528	33	33	0
 SparklingTapir/160640380.annotation.pkt	113520	30	30	0
-InvincibleJellyfish/1205744881.mp4	9537490606	236	16	12
+InvincibleJellyfish/1205744881.mp4	9568664268	239	16	13
 PleasantMeerkat/1616300047.tracking.pkt	128357650	25	25	0
 InvincibleJellyfish/1575593225.tracking.pkt	103815696	33	30	1
 TranquilPanther/1057775501.annotation.pkt	116157	31	31	0
@@ -1563,7 +1563,7 @@ AdaptableSnail/44566106.annotation.pkt	260280	36	36	0
 SparklingTapir/361341393.tracking.pkt	2190725	25	25	0
 JovialSwallow/1302253424.slp	84572841	18	16	2
 NiftyGoldfinch/1539947238.mp4	8418424598	179	17	5
-InvincibleJellyfish/1622370886.mp4	8941268407	236	15	13
+InvincibleJellyfish/1622370886.mp4	9493571919	237	16	13
 InvincibleJellyfish/1792494407.mp4	10246345675	277	17	14
 JovialSwallow/197087697.slp	83653124	18	16	1
 InvincibleJellyfish/329207849.mp4	8958796207	236	15	12
@@ -1586,7 +1586,7 @@ TranquilPanther/477037938.mp4	1053790408	41	15	5
 ReflectiveManatee/2068280177.slp	133019200	17	15	2
 SparklingTapir/1500351368.tracking.pkt	2365821	27	27	0
 GroovyShrew/2090182106.tracking.pkt	43627976	28	28	0
-InvincibleJellyfish/1106234543.mp4	9581677247	257	16	16
+InvincibleJellyfish/1106234543.mp4	9777421602	272	16	17
 PleasantMeerkat/1375833299.mp4	32737033074	686	15	13
 LyricalHare/906127418.tracking.pkt	165691792	30	30	0
 JovialSwallow/1842945543.tracking.pkt	49161008	26	26	0
@@ -1648,7 +1648,7 @@ GroovyShrew/2090182106.slp	81183761	22	15	4
 InvincibleJellyfish/148382937.mp4	9002174967	238	15	11
 JovialSwallow/992602149.annotation.pkt	120590	31	31	0
 PleasantMeerkat/74645358.tracking.pkt	120610890	24	24	0
-videos.csv	38456880	112	112	0
+videos.csv	40860435	119	119	0
 LyricalHare/2109194646.mp4	1121205670	57	16	9
 TranquilPanther/675808983.annotation.pkt	123969	31	30	1
 CautiousGiraffe/531143932.annotation.pkt	131515	29	29	0
@@ -1756,7 +1756,7 @@ PleasantMeerkat/1100416981.mp4	30910754263	685	14	13
 AdaptableSnail/44566106.slp	626582370	30	15	3
 CautiousGiraffe/1760807472.tracking.pkt	61627230	27	27	0
 JovialSwallow/420937257.mp4	534933600	42	15	9
-AdaptableSnail/1351098077.mp4	5972684519	155	18	12
+AdaptableSnail/1351098077.mp4	6079446667	158	18	13
 JovialSwallow/1164701770.slp	81039936	18	16	2
 ElegantMink/1696726102.mp4	2690816511	106	19	8
 CautiousGiraffe/370095516.mp4	2095628627	70	16	9
@@ -1794,7 +1794,7 @@ CautiousGiraffe/1539773935.mp4	2257792792	76	15	6
 DeliriousFly/1583001170.annotation.pkt	122048	32	32	0
 TranquilPanther/2138781893.mp4	619900811	35	15	5
 InvincibleJellyfish/1239915365.annotation.pkt	158286	37	37	0
-DeliriousFly/1111879570.mp4	1087034755	58	16	10
+DeliriousFly/1111879570.mp4	1134869983	68	16	12
 ElegantMink/277941336.mp4	1866171515	79	17	8
 CautiousGiraffe/1657896715.annotation.pkt	118929	29	29	0
 InvincibleJellyfish/1700300193.slp	173912574	22	17	3
@@ -1808,7 +1808,7 @@ JovialSwallow/487081947.slp	84355812	18	16	1
 InvincibleJellyfish/1624285452.annotation.pkt	148176	36	36	0
 InvincibleJellyfish/911333935.slp	173148510	22	17	3
 InvincibleJellyfish/1622370886.annotation.pkt	157356	36	36	0
-DeliriousFly/1078431724.mp4	953757668	58	21	12
+DeliriousFly/1078431724.mp4	1058130360	64	23	14
 JovialSwallow/247104096.slp	83312084	18	16	1
 SparklingTapir/762080930.tracking.pkt	6503744	26	26	0
 CautiousGiraffe/814579996.slp	123646575	16	14	2
@@ -1853,7 +1853,7 @@ PleasantMeerkat/1070908457.tracking.pkt	114441025	25	25	0
 UppityFerret/1725214092.mp4	751410371	47	17	10
 SparklingTapir/1127527475.slp	170083736	23	15	5
 TranquilPanther/1735658729.annotation.pkt	199299	31	31	0
-BoisterousParrot/1059582964.mp4	6483026262	319	14	13
+BoisterousParrot/1059582964.mp4	6543230468	325	14	14
 CautiousGiraffe/956792603.slp	116030868	16	14	1
 InvincibleJellyfish/2050517184.mp4	8942508711	238	15	12
 SparklingTapir/413085535.slp	9945000	17	16	1
@@ -1869,7 +1869,7 @@ JovialSwallow/762151225.annotation.pkt	123504	31	31	0
 SparklingTapir/2036366833.slp	154920789	19	14	4
 ReflectiveManatee/315178669.annotation.pkt	145282	34	34	0
 LyricalHare/835416988.tracking.pkt	157874253	28	28	0
-InvincibleJellyfish/1106234543.annotation.pkt	163527	39	39	0
+InvincibleJellyfish/1106234543.annotation.pkt	167720	40	40	0
 JovialSwallow/383642292.annotation.pkt	118234	31	31	0
 GroovyShrew/593750722.tracking.pkt	113178044	28	28	0
 BoisterousParrot/2029532759.mp4	5506706725	165	14	9
@@ -1918,7 +1918,7 @@ SparklingTapir/150420663.tracking.pkt	16979898	26	26	0
 InvincibleJellyfish/1613426084.mp4	8938417595	234	15	13
 PleasantMeerkat/1769027005.annotation.pkt	95439	29	29	0
 ReflectiveManatee/824843270.mp4	3813355033	155	15	9
-PleasantMeerkat/812480705.tracking.pkt	131436786	26	26	0
+PleasantMeerkat/812480705.tracking.pkt	136492047	27	27	0
 SparklingTapir/2018930670.tracking.pkt	20191491	27	27	0
 SparklingTapir/258755875.slp	23214256	16	15	1
 ElegantMink/277941336.slp	232944993	21	15	5
@@ -1926,7 +1926,7 @@ SparklingTapir/1707173618.slp	104229108	18	16	1
 SparklingTapir/961245099.tracking.pkt	20217158	26	26	0
 UppityFerret/1131517877.annotation.pkt	155661	33	33	0
 InvincibleJellyfish/262394522.mp4	8383511489	232	14	11
-DeliriousFly/1127431633.mp4	1503308996	64	16	10
+DeliriousFly/1127431633.mp4	1522445747	68	16	11
 InvincibleJellyfish/1792494407.tracking.pkt	126836111	38	36	1
 InvincibleJellyfish/2161338.annotation.pkt	162260	38	38	0
 CautiousGiraffe/408133127.mp4	2330926447	77	16	7
@@ -2098,7 +2098,7 @@ UppityFerret/1241447869.tracking.pkt	182432085	33	33	0
 InvincibleJellyfish/764405255.tracking.pkt	108153472	32	32	0
 InvincibleJellyfish/1239781346.mp4	9674330847	244	16	14
 SparklingTapir/1497516919.annotation.pkt	98580	30	30	0
-DeliriousFly/870710960.mp4	895030968	49	16	8
+DeliriousFly/870710960.mp4	913901187	53	16	9
 NiftyGoldfinch/1891285441.tracking.pkt	82386360	28	28	0
 JovialSwallow/1132664701.mp4	526550058	42	15	8
 UppityFerret/2757522.tracking.pkt	149480235	27	27	0

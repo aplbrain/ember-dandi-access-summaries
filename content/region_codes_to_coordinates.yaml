@@ -103,6 +103,9 @@ GCP/us-west4:
 GitHub:
   latitude: null
   longitude: null
+HKG:
+  latitude: 22.4488
+  longitude: 114.0978
 HKG/HCW: &id001
   latitude: 22.4488
   longitude: 114.0978
@@ -168,6 +171,9 @@ MEX/YUC:
 MMR/06:
   latitude: 17.1117
   longitude: 96.111
+MYS:
+  latitude: 2.5287
+  longitude: 113.8371
 MYS/14:
   latitude: 3.1384
   longitude: 101.698
