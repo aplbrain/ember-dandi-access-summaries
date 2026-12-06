@@ -1,0 +1,7 @@
+region	bytes_sent	number_of_requests	number_of_downloads	number_of_views
+AWS/us-east-1	36201033290	5019	362	732
+USA/GA	447438831	8	8	0
+USA/VA	1015024912	289	34	10
+GCP/us-central1	97680914	4	4	0
+USA/ME	199721481	364	364	0
+USA/NY	572010582	266	29	8
