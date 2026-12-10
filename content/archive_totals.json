@@ -1,9 +1,9 @@
 {
-  "number_of_requesters": 1015,
+  "number_of_requesters": 1024,
   "number_of_unique_countries": 26,
   "number_of_unique_regions": 90,
-  "total_bytes_sent": 219246441080051,
-  "total_number_of_downloads": 493981,
-  "total_number_of_requests": 16244897,
-  "total_number_of_views": 254983
+  "total_bytes_sent": 220043187007065,
+  "total_number_of_downloads": 498934,
+  "total_number_of_requests": 16441669,
+  "total_number_of_views": 255059
 }

@@ -113,7 +113,7 @@ bees/labeled-data/bees_train/img_000603_frame_00085159.png	27151920	20	20	0
 bees/labeled-data/bees_train/img_000118_frame_00079972.png	28113820	20	20	0
 bees/labeled-data/bees_train/img_000010_frame_00090997.png	27304000	20	20	0
 bees/labeled-data/bees_train/img_000496_frame_00073892.png	28131560	20	20	0
-bees/labeled-data/bees_train/CollectedData_EMBER.csv	15497496	18	18	0
+bees/labeled-data/bees_train/CollectedData_EMBER.csv	16358468	19	19	0
 bees/labeled-data/bees_train/img_000055_frame_00112466.png	23089760	20	20	0
 bees/labeled-data/bees_train/img_000241_frame_00079972.png	28487480	20	20	0
 bees/labeled-data/bees_train/img_000417_frame_00065957.png	21385620	20	20	0
@@ -747,7 +747,7 @@ bees_test/img_000041_frame_00023442.png	4313036	4	4	0
 bees_test/img_000061_frame_00048068.png	4227640	4	4	0
 bees_test/img_000063_frame_00059979.png	4674168	4	4	0
 bees_test/img_000070_frame_00132941.png	5489792	4	4	0
-bees_test/CollectedData_EMBER.csv	560760	5	5	0
+bees_test/CollectedData_EMBER.csv	672912	6	6	0
 bees_test/img_000025_frame_00019993.png	5608460	4	4	0
 bees_test/img_000072_frame_00071262.png	4684444	4	4	0
 bees_test/img_000065_frame_00029514.png	3898560	4	4	0
