@@ -1,3 +1,6 @@
+AUS/VIC:
+  latitude: -37.0082
+  longitude: 144.75
 AWS/eu-central-1:
   latitude: 50.1169
   longitude: 8.6837
@@ -25,6 +28,9 @@ CAN/QC:
 CHE/AG:
   latitude: 47.4176
   longitude: 8.1999
+CHE/GE:
+  latitude: 46.237
+  longitude: 6.1176
 CHE/ZH:
   latitude: 47.4297
   longitude: 8.6609
@@ -34,6 +40,9 @@ CHN:
 CHN/BJ:
   latitude: 39.9488
   longitude: 116.389
+CHN/GD:
+  latitude: 23.7924
+  longitude: 113.72
 CHN/HN:
   latitude: 27.6667
   longitude: 111.712
@@ -46,6 +55,9 @@ CRI/SJ:
 DEU:
   latitude: 50.9617
   longitude: 9.6783
+DEU/BE:
+  latitude: 52.5131
+  longitude: 13.4213
 DEU/BW:
   latitude: 48.59
   longitude: 9.0033
@@ -73,6 +85,9 @@ FIN/19:
 FRA/IDF:
   latitude: 48.7955
   longitude: 2.3577
+FRA/OCC:
+  latitude: 43.6684
+  longitude: 2.1012
 FRA/PAC:
   latitude: 43.9214
   longitude: 6.117
@@ -143,6 +158,9 @@ ITA/34:
 ITA/88:
   latitude: 40.1047
   longitude: 9.0182
+JPN:
+  latitude: 36.1425
+  longitude: 138.4422
 JPN/23:
   latitude: 34.9973
   longitude: 137.214
@@ -198,6 +216,9 @@ SWE/AB:
 TWN/TPE:
   latitude: 25.0904
   longitude: 121.559
+TWN/TXG:
+  latitude: 24.238
+  longitude: 120.966
 USA:
   latitude: 39.5385
   longitude: -97.4826
