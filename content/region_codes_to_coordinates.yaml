@@ -146,6 +146,9 @@ IND/TN:
 IND/WB:
   latitude: 23.0523
   longitude: 87.7289
+IRN:
+  latitude: 32.1662
+  longitude: 54.9315
 ISL/1:
   latitude: 64.2277
   longitude: -21.536
@@ -161,6 +164,9 @@ ITA/88:
 JPN:
   latitude: 36.1425
   longitude: 138.4422
+JPN/13:
+  latitude: 35.6578
+  longitude: 139.407
 JPN/23:
   latitude: 34.9973
   longitude: 137.214
@@ -213,6 +219,9 @@ SWE:
 SWE/AB:
   latitude: 59.3659
   longitude: 17.8652
+SWE/O:
+  latitude: 58.2428
+  longitude: 12.8371
 TWN/TPE:
   latitude: 25.0904
   longitude: 121.559
@@ -264,6 +273,9 @@ USA/NC:
 USA/NH:
   latitude: 43.5993
   longitude: -71.6301
+USA/NJ:
+  latitude: 40.0449
+  longitude: -74.4653
 USA/NY:
   latitude: 43.1988
   longitude: -75.3242
