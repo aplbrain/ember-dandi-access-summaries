@@ -1,75 +1,75 @@
 {
   "000207": {
-    "number_of_requesters": 39,
+    "number_of_requesters": 46,
     "number_of_unique_countries": 7,
     "number_of_unique_regions": 16,
-    "total_bytes_sent": 37208253,
-    "total_number_of_downloads": 100,
-    "total_number_of_requests": 220,
-    "total_number_of_views": 17
+    "total_bytes_sent": 41442181,
+    "total_number_of_downloads": 110,
+    "total_number_of_requests": 245,
+    "total_number_of_views": 20
   },
   "000265": {
-    "number_of_requesters": 29,
+    "number_of_requesters": 32,
     "number_of_unique_countries": 5,
     "number_of_unique_regions": 18,
-    "total_bytes_sent": 441929683,
-    "total_number_of_downloads": 57,
-    "total_number_of_requests": 158,
-    "total_number_of_views": 15
+    "total_bytes_sent": 551752936,
+    "total_number_of_downloads": 63,
+    "total_number_of_requests": 240,
+    "total_number_of_views": 22
   },
   "000364": {
-    "number_of_requesters": 21,
-    "number_of_unique_countries": 0,
-    "number_of_unique_regions": 0,
-    "total_bytes_sent": 15061688812845,
-    "total_number_of_downloads": 176,
-    "total_number_of_requests": 1752528,
-    "total_number_of_views": 46
+    "number_of_requesters": 68,
+    "number_of_unique_countries": 1,
+    "number_of_unique_regions": 8,
+    "total_bytes_sent": 32559272653292,
+    "total_number_of_downloads": 400,
+    "total_number_of_requests": 1888504,
+    "total_number_of_views": 259
   },
   "000398": {
-    "number_of_requesters": 15,
+    "number_of_requesters": 20,
     "number_of_unique_countries": 2,
     "number_of_unique_regions": 7,
-    "total_bytes_sent": 2870707643,
+    "total_bytes_sent": 3760742429,
     "total_number_of_downloads": 40,
-    "total_number_of_requests": 70,
-    "total_number_of_views": 18
+    "total_number_of_requests": 102,
+    "total_number_of_views": 29
   },
   "000463": {
-    "number_of_requesters": 85,
+    "number_of_requesters": 90,
     "number_of_unique_countries": 8,
     "number_of_unique_regions": 24,
-    "total_bytes_sent": 7154312692812,
-    "total_number_of_downloads": 9630,
-    "total_number_of_requests": 136831,
-    "total_number_of_views": 1141
+    "total_bytes_sent": 10420143978108,
+    "total_number_of_downloads": 10258,
+    "total_number_of_requests": 217169,
+    "total_number_of_views": 7364
   },
   "000465": {
-    "number_of_requesters": 120,
+    "number_of_requesters": 124,
     "number_of_unique_countries": 8,
     "number_of_unique_regions": 30,
-    "total_bytes_sent": 43887570384294,
-    "total_number_of_downloads": 434,
-    "total_number_of_requests": 1677796,
-    "total_number_of_views": 485
+    "total_bytes_sent": 57414673884551,
+    "total_number_of_downloads": 452,
+    "total_number_of_requests": 1904510,
+    "total_number_of_views": 707
   },
   "000466": {
-    "number_of_requesters": 78,
+    "number_of_requesters": 83,
     "number_of_unique_countries": 2,
     "number_of_unique_regions": 14,
-    "total_bytes_sent": 538571268224,
-    "total_number_of_downloads": 15117,
-    "total_number_of_requests": 399230,
-    "total_number_of_views": 7358
+    "total_bytes_sent": 747105640832,
+    "total_number_of_downloads": 17895,
+    "total_number_of_requests": 478100,
+    "total_number_of_views": 11898
   },
   "000468": {
-    "number_of_requesters": 4,
+    "number_of_requesters": 7,
     "number_of_unique_countries": 0,
     "number_of_unique_regions": 0,
-    "total_bytes_sent": 17232812,
-    "total_number_of_downloads": 41,
-    "total_number_of_requests": 85,
-    "total_number_of_views": 2
+    "total_bytes_sent": 22773367,
+    "total_number_of_downloads": 47,
+    "total_number_of_requests": 111,
+    "total_number_of_views": 10
   },
   "000469": {
     "number_of_requesters": 8,
@@ -99,31 +99,31 @@
     "total_number_of_views": 137
   },
   "000479": {
-    "number_of_requesters": 21,
+    "number_of_requesters": 23,
     "number_of_unique_countries": 3,
     "number_of_unique_regions": 14,
-    "total_bytes_sent": 554229343,
-    "total_number_of_downloads": 51,
-    "total_number_of_requests": 468,
-    "total_number_of_views": 12
+    "total_bytes_sent": 578233420,
+    "total_number_of_downloads": 52,
+    "total_number_of_requests": 501,
+    "total_number_of_views": 14
   },
   "000527": {
-    "number_of_requesters": 26,
+    "number_of_requesters": 31,
     "number_of_unique_countries": 4,
     "number_of_unique_regions": 13,
-    "total_bytes_sent": 914678059,
+    "total_bytes_sent": 1048187036,
     "total_number_of_downloads": 501,
-    "total_number_of_requests": 527,
-    "total_number_of_views": 17
+    "total_number_of_requests": 672,
+    "total_number_of_views": 105
   },
   "000532": {
-    "number_of_requesters": 32,
+    "number_of_requesters": 37,
     "number_of_unique_countries": 3,
     "number_of_unique_regions": 8,
-    "total_bytes_sent": 11484295903221,
-    "total_number_of_downloads": 805,
-    "total_number_of_requests": 1340981,
-    "total_number_of_views": 215
+    "total_bytes_sent": 22615496743089,
+    "total_number_of_downloads": 911,
+    "total_number_of_requests": 1508403,
+    "total_number_of_views": 495
   },
   "000533": {
     "number_of_requesters": 12,
@@ -135,31 +135,31 @@
     "total_number_of_views": 0
   },
   "000542": {
-    "number_of_requesters": 11,
+    "number_of_requesters": 14,
     "number_of_unique_countries": 3,
     "number_of_unique_regions": 7,
-    "total_bytes_sent": 13754381,
+    "total_bytes_sent": 15608619,
     "total_number_of_downloads": 63,
-    "total_number_of_requests": 63,
-    "total_number_of_views": 0
+    "total_number_of_requests": 67,
+    "total_number_of_views": 4
   },
   "000564": {
-    "number_of_requesters": 242,
+    "number_of_requesters": 256,
     "number_of_unique_countries": 20,
-    "number_of_unique_regions": 61,
-    "total_bytes_sent": 4480925066296,
-    "total_number_of_downloads": 67711,
-    "total_number_of_requests": 176055,
-    "total_number_of_views": 10314
+    "number_of_unique_regions": 65,
+    "total_bytes_sent": 4802719240192,
+    "total_number_of_downloads": 71942,
+    "total_number_of_requests": 187935,
+    "total_number_of_views": 13225
   },
   "000598": {
-    "number_of_requesters": 28,
+    "number_of_requesters": 97,
     "number_of_unique_countries": 0,
     "number_of_unique_regions": 0,
-    "total_bytes_sent": 19191027666,
-    "total_number_of_downloads": 14967,
-    "total_number_of_requests": 14991,
-    "total_number_of_views": 5
+    "total_bytes_sent": 20489449248,
+    "total_number_of_downloads": 15109,
+    "total_number_of_requests": 15967,
+    "total_number_of_views": 837
   },
   "000607": {
     "number_of_requesters": 6,
@@ -171,22 +171,22 @@
     "total_number_of_views": 0
   },
   "000632": {
-    "number_of_requesters": 78,
-    "number_of_unique_countries": 1,
-    "number_of_unique_regions": 6,
-    "total_bytes_sent": 3516010755218,
-    "total_number_of_downloads": 458,
-    "total_number_of_requests": 414945,
-    "total_number_of_views": 153
+    "number_of_requesters": 86,
+    "number_of_unique_countries": 2,
+    "number_of_unique_regions": 11,
+    "total_bytes_sent": 7349515683845,
+    "total_number_of_downloads": 545,
+    "total_number_of_requests": 510078,
+    "total_number_of_views": 323
   },
   "000636": {
-    "number_of_requesters": 12,
+    "number_of_requesters": 18,
     "number_of_unique_countries": 2,
     "number_of_unique_regions": 6,
-    "total_bytes_sent": 324989258286,
-    "total_number_of_downloads": 8366,
-    "total_number_of_requests": 148436,
-    "total_number_of_views": 2558
+    "total_bytes_sent": 520073081424,
+    "total_number_of_downloads": 11211,
+    "total_number_of_requests": 188559,
+    "total_number_of_views": 5817
   },
   "undetermined": {
     "number_of_requesters": 517,

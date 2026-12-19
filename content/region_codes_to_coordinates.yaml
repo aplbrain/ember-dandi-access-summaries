@@ -167,6 +167,9 @@ JPN:
 JPN/13:
   latitude: 35.6578
   longitude: 139.407
+JPN/14:
+  latitude: 35.4378
+  longitude: 139.344
 JPN/23:
   latitude: 34.9973
   longitude: 137.214
@@ -222,6 +225,9 @@ SWE/AB:
 SWE/O:
   latitude: 58.2428
   longitude: 12.8371
+TWN/NWT:
+  latitude: 23.6524
+  longitude: 120.8682
 TWN/TPE:
   latitude: 25.0904
   longitude: 121.559
@@ -282,6 +288,9 @@ USA/NY:
 USA/OH:
   latitude: 40.0924
   longitude: -82.6719
+USA/OR:
+  latitude: 43.8333
+  longitude: -120.386
 USA/PA:
   latitude: 40.8601
   longitude: -77.6094
