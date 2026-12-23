@@ -57,11 +57,11 @@ workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/d
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/training-datasets/iteration-0/UnaugmentedDataSet_beesAug26/CollectedData_EMBER.h5	2643505	5	4	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/dlc-models-pytorch/iteration-0/beesAug26-trainset89shuffle1/test/inference_cfg.yaml	880	5	4	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/training-datasets/iteration-0/UnaugmentedDataSet_beesAug26/Documentation_data-bees_89shuffle1.pickle	1981315	5	4	1
-workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/dlc-models-pytorch/iteration-0/beesAug26-trainset89shuffle1/train/learning_stats.csv	1778	7	6	1
+workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/dlc-models-pytorch/iteration-0/beesAug26-trainset89shuffle1/train/learning_stats.csv	2032	8	7	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_training_run.json	9216	12	11	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/training-datasets/iteration-0/UnaugmentedDataSet_beesAug26/metadata.yaml	1215	5	4	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/config.yaml	8840	5	4	1
-workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/training-datasets/iteration-0/UnaugmentedDataSet_beesAug26/CollectedData_EMBER.csv	6764261	7	6	1
+workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/training-datasets/iteration-0/UnaugmentedDataSet_beesAug26/CollectedData_EMBER.csv	7730584	8	7	1
 workflow-results/20261023T195506Z-bd5f564ec9f54beba0460afd41e1c05a/dlc_project/dlc-models-pytorch/iteration-0/beesAug26-trainset89shuffle1/test/pose_cfg.yaml	2880	5	4	1
 bees/labeled-data/bees_train/img_000214_frame_00029359.png	20351205	21	20	1
 bees/labeled-data/bees_train/img_000189_frame_00000000.png	22989393	21	20	1
@@ -113,7 +113,7 @@ bees/labeled-data/bees_train/img_000603_frame_00085159.png	28509516	21	20	1
 bees/labeled-data/bees_train/img_000118_frame_00079972.png	29519511	21	20	1
 bees/labeled-data/bees_train/img_000010_frame_00090997.png	32764800	24	23	1
 bees/labeled-data/bees_train/img_000496_frame_00073892.png	29538138	21	20	1
-bees/labeled-data/bees_train/CollectedData_EMBER.csv	19802356	23	22	1
+bees/labeled-data/bees_train/CollectedData_EMBER.csv	20663328	24	23	1
 bees/labeled-data/bees_train/img_000055_frame_00112466.png	24244248	21	20	1
 bees/labeled-data/bees_train/img_000241_frame_00079972.png	29911854	21	20	1
 bees/labeled-data/bees_train/img_000417_frame_00065957.png	22454901	21	20	1
@@ -148,7 +148,7 @@ bees/labeled-data/bees_train/img_000405_frame_00001269.png	24508890	21	20	1
 bees/labeled-data/bees_train/img_000148_frame_00005950.png	28529676	21	20	1
 bees/labeled-data/bees_train/img_000616_frame_00075201.png	28693707	21	20	1
 bees/labeled-data/bees_train/img_000628_frame_00018207.png	28828569	21	20	1
-bees/labeled-data/bees_val/CollectedData_EMBER.csv	2582760	24	23	1
+bees/labeled-data/bees_val/CollectedData_EMBER.csv	2690375	25	24	1
 bees/labeled-data/bees_train/img_000500_frame_00014500.png	29214969	21	20	1
 bees/labeled-data/bees_train/img_000410_frame_00025111.png	28652253	21	20	1
 bees/labeled-data/bees_train/img_000206_frame_00098383.png	20336925	21	20	1
@@ -747,7 +747,7 @@ bees_test/img_000041_frame_00023442.png	5391295	5	4	1
 bees_test/img_000061_frame_00048068.png	5284550	5	4	1
 bees_test/img_000063_frame_00059979.png	5842710	5	4	1
 bees_test/img_000070_frame_00132941.png	6862240	5	4	1
-bees_test/CollectedData_EMBER.csv	1121520	10	9	1
+bees_test/CollectedData_EMBER.csv	1233672	11	10	1
 bees_test/img_000025_frame_00019993.png	7010575	5	4	1
 bees_test/img_000072_frame_00071262.png	5855555	5	4	1
 bees_test/img_000065_frame_00029514.png	4873200	5	4	1
@@ -822,7 +822,7 @@ bees_test/img_000027_frame_00121067.png	5279585	5	4	1
 bees_test/img_000077_frame_00062899.png	7098075	5	4	1
 bees_test/img_000003_frame_00012002.png	10918464	8	7	1
 bees_test/img_000022_frame_00159944.png	6864520	5	4	1
-inference-results/20261109T221400Z-c96a140ff97043d587d16d658f1b3306/ember_test/image_predictions_DLC_HrnetW32_beesAug26shuffle1_snapshot_1.csv	26907	3	2	1
+inference-results/20261109T221400Z-c96a140ff97043d587d16d658f1b3306/ember_test/image_predictions_DLC_HrnetW32_beesAug26shuffle1_snapshot_1.csv	35876	4	3	1
 bees_test/img_000014_frame_00091167.png	5933720	5	4	1
 bees_test/img_000013_frame_00053197.png	5859305	5	4	1
 bees_test/img_000026_frame_00175255.png	6780925	5	4	1
@@ -830,4 +830,4 @@ bees_test/img_000006_frame_00063075.png	11132112	8	7	1
 bees_test/img_000028_frame_00128655.png	5318070	5	4	1
 bees_test/img_000021_frame_00021533.png	5780410	5	4	1
 bees_test/img_000036_frame_00070864.png	6918535	5	4	1
-inference-results/20261109T221400Z-c96a140ff97043d587d16d658f1b3306/ember_test/keypoint_errors.csv	6360	3	2	1
+inference-results/20261109T221400Z-c96a140ff97043d587d16d658f1b3306/ember_test/keypoint_errors.csv	8480	4	3	1
