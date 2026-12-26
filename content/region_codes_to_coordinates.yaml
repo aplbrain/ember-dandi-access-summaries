@@ -64,6 +64,9 @@ CHN/HN:
 CHN/YN:
   latitude: 24.4603
   longitude: 101.661
+CHN/ZJ:
+  latitude: 29.1084
+  longitude: 119.97
 CRI/SJ:
   latitude: 9.6037
   longitude: -84.0105
@@ -124,6 +127,9 @@ GCP/europe-west4:
 GCP/us-central1:
   latitude: 41.2619
   longitude: -95.8608
+GCP/us-east1:
+  latitude: 32.8608
+  longitude: -79.9746
 GCP/us-east5:
   latitude: 39.9587
   longitude: -82.9987
@@ -182,6 +188,9 @@ ITA/88:
 JPN:
   latitude: 36.1425
   longitude: 138.4422
+JPN/01:
+  latitude: 43.37
+  longitude: 142.805
 JPN/13:
   latitude: 35.6578
   longitude: 139.407
@@ -194,6 +203,9 @@ JPN/23:
 JPN/27:
   latitude: 34.5993
   longitude: 135.519
+KOR/11:
+  latitude: 37.5408
+  longitude: 126.994
 KOR/30:
   latitude: 36.3563
   longitude: 127.401
