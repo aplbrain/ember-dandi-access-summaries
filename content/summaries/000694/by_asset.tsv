@@ -4,7 +4,7 @@ participants.tsv	1776	37	37	0
 sub-demo03/ieeg/sub-demo03_space-MNI152NLin6Asym_electrodes.tsv	1073592	62	62	0
 participants.json	5256	24	24	0
 dataset_description.json	10035	9	9	0
-sub-demo01/ieeg/sub-demo01_space-MNI152NLin6Asym_electrodes.tsv	6014200	74	71	3
+sub-demo01/ieeg/sub-demo01_space-MNI152NLin6Asym_electrodes.tsv	6251661	78	73	4
 README.md	7460	5	5	0
 space-MNI152NLin6Asym_coordsystem.json	1778	7	7	0
 sub-demo02/ieeg/sub-demo02_space-MNI152NLin6Asym_electrodes.tsv	6372885	59	59	0
