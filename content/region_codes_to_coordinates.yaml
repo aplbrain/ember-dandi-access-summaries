@@ -182,6 +182,9 @@ ITA:
 ITA/34:
   latitude: 45.5949
   longitude: 11.8237
+ITA/62:
+  latitude: 41.945
+  longitude: 12.8582
 ITA/88:
   latitude: 40.1047
   longitude: 9.0182
@@ -270,6 +273,9 @@ UKR/59:
 USA:
   latitude: 39.5385
   longitude: -97.4826
+USA/AZ:
+  latitude: 34.3046
+  longitude: -111.935
 USA/CA:
   latitude: 36.7496
   longitude: -119.591

@@ -1,8 +1,8 @@
 asset_path	bytes_sent	number_of_requests	number_of_downloads	number_of_views
 dataset_description.json	5578	24	20	4
-sub-2/sub-2_video.mp4	203446314	48	3	2
-sub-1/sub-1_annotations.nwb	9251741	47	20	6
-sub-1/annotated_frames.avi	14174933	62	5	5
+sub-2/sub-2_video.mp4	227548460	55	3	3
+sub-1/sub-1_annotations.nwb	9832269	50	21	6
+sub-1/annotated_frames.avi	14174946	75	5	8
 sub-1/frame_map.json	2450	7	7	0
 sub-2/sub-2_pose_estimation.slp	5905536	7	6	1
-sub-1/mice.mp4	386981752	95	5	11
+sub-1/mice.mp4	523844348	160	5	12

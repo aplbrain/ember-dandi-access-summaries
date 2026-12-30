@@ -1,5 +1,5 @@
 asset_path	bytes_sent	number_of_requests	number_of_downloads	number_of_views
-bees/labeled-data/bees_train/img_000445_frame_00177203.png	29208081	21	20	1
+bees/labeled-data/bees_train/img_000445_frame_00177203.png	30598942	22	21	1
 bees/labeled-data/bees_train/img_000345_frame_00143703.png	29530347	21	20	1
 bees/labeled-data/bees_train/img_000108_frame_00076204.png	28341915	21	20	1
 bees/labeled-data/bees_train/img_000581_frame_00148999.png	29315223	21	20	1
@@ -30,7 +30,7 @@ bees/labeled-data/bees_train/img_000526_frame_00026123.png	22470273	21	20	1
 bees/labeled-data/bees_train/img_000124_frame_00021779.png	24612378	21	20	1
 bees/labeled-data/bees_train/img_000508_frame_00125102.png	20704908	21	20	1
 bees/labeled-data/bees_train/img_000243_frame_00131744.png	22639869	21	20	1
-bees/labeled-data/bees_train/img_000117_frame_00162998.png	22570569	21	20	1
+bees/labeled-data/bees_train/img_000117_frame_00162998.png	23645358	22	21	1
 bees/labeled-data/bees_train/img_000078_frame_00012671.png	28478226	21	20	1
 bees/labeled-data/bees_train/img_000246_frame_00103526.png	27400170	21	20	1
 bees/labeled-data/bees_train/img_000522_frame_00048300.png	29082963	21	20	1
@@ -125,7 +125,7 @@ bees/labeled-data/bees_train/img_000140_frame_00139951.png	25081056	21	20	1
 bees/labeled-data/bees_train/img_000255_frame_00037249.png	28831824	21	20	1
 bees/labeled-data/bees_train/img_000160_frame_00041571.png	24861312	21	20	1
 bees/labeled-data/bees_train/img_000065_frame_00123214.png	24712590	21	20	1
-bees/labeled-data/bees_train/img_000265_frame_00140924.png	29334858	21	20	1
+bees/labeled-data/bees_train/img_000265_frame_00140924.png	30731756	22	21	1
 bees/labeled-data/bees_val/img_000072_frame_00038916.png	30219483	21	20	1
 bees/labeled-data/bees_train/img_000109_frame_00179113.png	28456302	21	20	1
 bees/labeled-data/bees_train/img_000596_frame_00119958.png	28567602	21	20	1
@@ -146,7 +146,7 @@ bees/labeled-data/bees_train/img_000250_frame_00084883.png	29453382	21	20	1
 bees/labeled-data/bees_train/img_000505_frame_00068553.png	28036848	21	20	1
 bees/labeled-data/bees_train/img_000405_frame_00001269.png	24508890	21	20	1
 bees/labeled-data/bees_train/img_000148_frame_00005950.png	28529676	21	20	1
-bees/labeled-data/bees_train/img_000616_frame_00075201.png	28693707	21	20	1
+bees/labeled-data/bees_train/img_000616_frame_00075201.png	30060074	22	21	1
 bees/labeled-data/bees_train/img_000628_frame_00018207.png	28828569	21	20	1
 bees/labeled-data/bees_val/CollectedData_EMBER.csv	2690375	25	24	1
 bees/labeled-data/bees_train/img_000500_frame_00014500.png	29214969	21	20	1
@@ -167,13 +167,13 @@ bees/labeled-data/bees_train/img_000114_frame_00147398.png	28958979	21	20	1
 bees/labeled-data/bees_train/img_000153_frame_00082927.png	24823512	21	20	1
 bees/labeled-data/bees_train/img_000392_frame_00147412.png	28829052	21	20	1
 bees/labeled-data/bees_val/img_000057_frame_00079972.png	28587132	21	20	1
-bees/labeled-data/bees_train/img_000245_frame_00009859.png	28503426	21	20	1
+bees/labeled-data/bees_train/img_000245_frame_00009859.png	29860732	22	21	1
 bees/labeled-data/bees_train/img_000493_frame_00091035.png	21803397	21	20	1
 bees/labeled-data/bees_train/img_000022_frame_00056138.png	24242841	21	20	1
 bees/labeled-data/bees_train/img_000490_frame_00163206.png	23128980	21	20	1
 bees/labeled-data/bees_train/img_000007_frame_00038320.png	32234712	24	23	1
 bees/labeled-data/bees_train/img_000212_frame_00173557.png	27750996	21	20	1
-bees/labeled-data/bees_train/img_000530_frame_00136439.png	30271857	21	20	1
+bees/labeled-data/bees_train/img_000530_frame_00136439.png	31713374	22	21	1
 bees/labeled-data/bees_train/img_000360_frame_00048341.png	22252881	21	20	1
 bees/labeled-data/bees_train/img_000005_frame_00134630.png	33086160	24	23	1
 bees/labeled-data/bees_val/img_000067_frame_00173189.png	20815011	21	20	1
@@ -212,7 +212,7 @@ bees/labeled-data/bees_train/img_000207_frame_00114444.png	22974210	21	20	1
 bees/labeled-data/bees_train/img_000441_frame_00091445.png	29658090	21	20	1
 bees/labeled-data/bees_train/img_000125_frame_00025854.png	24308634	21	20	1
 bees/labeled-data/bees_train/img_000415_frame_00149512.png	21920430	21	20	1
-bees/labeled-data/bees_val/img_000022_frame_00014397.png	28502901	21	20	1
+bees/labeled-data/bees_val/img_000022_frame_00014397.png	29860182	22	21	1
 bees/labeled-data/bees_train/img_000260_frame_00129418.png	24676554	21	20	1
 bees/labeled-data/bees_train/img_000593_frame_00107411.png	29612310	21	20	1
 bees/labeled-data/bees_val/img_000009_frame_00138719.png	32685096	24	23	1
@@ -236,7 +236,7 @@ bees/labeled-data/bees_train/img_000402_frame_00081201.png	28746228	21	20	1
 bees/labeled-data/bees_train/img_000611_frame_00158884.png	29108583	21	20	1
 bees/labeled-data/bees_train/img_000601_frame_00037454.png	28844991	21	20	1
 bees/labeled-data/bees_train/img_000409_frame_00164479.png	20715471	21	20	1
-bees/labeled-data/bees_train/img_000586_frame_00105374.png	24548181	21	20	1
+bees/labeled-data/bees_train/img_000586_frame_00105374.png	25717142	22	21	1
 bees/labeled-data/bees_train/img_000589_frame_00073206.png	29684193	21	20	1
 bees/labeled-data/bees_train/img_000324_frame_00084168.png	24233853	21	20	1
 bees/labeled-data/bees_train/img_000201_frame_00014112.png	21944769	21	20	1
@@ -273,7 +273,7 @@ bees/labeled-data/bees_train/img_000161_frame_00032077.png	24557610	21	20	1
 bees/labeled-data/bees_train/img_000567_frame_00006849.png	28248171	21	20	1
 bees/labeled-data/bees_train/img_000033_frame_00096727.png	21805770	21	20	1
 bees/labeled-data/bees_train/img_000527_frame_00099324.png	20571726	21	20	1
-bees/labeled-data/bees_train/img_000638_frame_00039986.png	29940036	21	20	1
+bees/labeled-data/bees_train/img_000638_frame_00039986.png	31365752	22	21	1
 bees/labeled-data/bees_val/img_000031_frame_00052517.png	27335490	21	20	1
 bees/labeled-data/bees_train/img_000525_frame_00124548.png	28263207	21	20	1
 bees/labeled-data/bees_train/img_000247_frame_00067940.png	22646988	21	20	1
@@ -314,7 +314,7 @@ bees/labeled-data/bees_train/img_000024_frame_00031842.png	24903249	21	20	1
 bees/labeled-data/bees_train/img_000483_frame_00130149.png	24300339	21	20	1
 bees/labeled-data/bees_train/img_000321_frame_00054102.png	30120426	21	20	1
 bees/labeled-data/bees_train/img_000234_frame_00137665.png	28309302	21	20	1
-bees/labeled-data/bees_train/img_000471_frame_00129338.png	27800262	21	20	1
+bees/labeled-data/bees_train/img_000471_frame_00129338.png	29124084	22	21	1
 bees/labeled-data/bees_train/img_000536_frame_00024011.png	28331121	21	20	1
 bees/labeled-data/bees_train/img_000568_frame_00021065.png	28971894	21	20	1
 bees/labeled-data/bees_train/img_000472_frame_00148855.png	22707426	21	20	1
@@ -327,7 +327,7 @@ bees/labeled-data/bees_train/img_000397_frame_00166261.png	26940249	21	20	1
 bees/labeled-data/bees_train/img_000323_frame_00049926.png	28475076	21	20	1
 bees/labeled-data/bees_train/img_000512_frame_00115458.png	20453454	21	20	1
 bees/labeled-data/bees_train/img_000524_frame_00032333.png	28255290	21	20	1
-bees/labeled-data/bees_train/img_000194_frame_00086623.png	29088108	21	20	1
+bees/labeled-data/bees_train/img_000194_frame_00086623.png	30473256	22	21	1
 bees/labeled-data/bees_train/img_000155_frame_00127119.png	22705557	21	20	1
 bees/labeled-data/bees_val/img_000049_frame_00063784.png	24615885	21	20	1
 bees/labeled-data/bees_train/img_000355_frame_00010473.png	24689658	21	20	1
@@ -350,7 +350,7 @@ bees/labeled-data/bees_val/img_000018_frame_00025336.png	30079518	21	20	1
 bees/labeled-data/bees_train/img_000334_frame_00000000.png	28087542	21	20	1
 bees/labeled-data/bees_train/img_000433_frame_00066219.png	24289440	21	20	1
 bees/labeled-data/bees_train/img_000622_frame_00178408.png	24224907	21	20	1
-bees/labeled-data/bees_train/img_000352_frame_00019993.png	24596061	21	20	1
+bees/labeled-data/bees_train/img_000352_frame_00019993.png	25767302	22	21	1
 bees/labeled-data/bees_train/img_000178_frame_00163733.png	24873219	21	20	1
 bees/labeled-data/bees_train/img_000635_frame_00025770.png	27385050	21	20	1
 bees/labeled-data/bees_train/img_000408_frame_00055502.png	20884164	21	20	1
@@ -394,7 +394,7 @@ bees/labeled-data/bees_train/img_000225_frame_00100487.png	28966644	21	20	1
 bees/labeled-data/bees_train/img_000624_frame_00020469.png	24291729	21	20	1
 bees/labeled-data/bees_val/img_000005_frame_00137833.png	23294832	24	23	1
 bees/labeled-data/bees_val/img_000014_frame_00105942.png	22587348	21	20	1
-bees/labeled-data/bees_train/img_000090_frame_00024136.png	28922082	21	20	1
+bees/labeled-data/bees_train/img_000090_frame_00024136.png	30299324	22	21	1
 bees/labeled-data/bees_train/img_000474_frame_00148405.png	24651921	21	20	1
 bees/labeled-data/bees_train/img_000356_frame_00142785.png	28145586	21	20	1
 bees/labeled-data/bees_train/img_000032_frame_00108072.png	24669120	21	20	1
@@ -416,7 +416,7 @@ bees/labeled-data/bees_train/img_000371_frame_00122318.png	27703074	21	20	1
 bees/labeled-data/bees_val/img_000035_frame_00172716.png	28818846	21	20	1
 bees/labeled-data/bees_train/img_000219_frame_00059979.png	20604528	21	20	1
 bees/labeled-data/bees_train/img_000542_frame_00109309.png	29210937	21	20	1
-bees/labeled-data/bees_train/img_000498_frame_00118308.png	28068159	21	20	1
+bees/labeled-data/bees_train/img_000498_frame_00118308.png	29404738	22	21	1
 bees/labeled-data/bees_train/img_000134_frame_00069529.png	24824814	21	20	1
 bees/labeled-data/bees_train/img_000460_frame_00158003.png	27830313	21	20	1
 bees/labeled-data/bees_train/img_000004_frame_00139951.png	33370680	24	23	1
@@ -433,7 +433,7 @@ bees/labeled-data/bees_train/img_000354_frame_00022088.png	20498940	21	20	1
 bees/labeled-data/bees_train/img_000626_frame_00122518.png	28433979	21	20	1
 bees/labeled-data/bees_train/img_000174_frame_00112811.png	22080639	21	20	1
 bees/labeled-data/bees_val/img_000015_frame_00087247.png	24672984	21	20	1
-bees/labeled-data/bees_train/img_000014_frame_00008162.png	25836904	25	22	2
+bees/labeled-data/bees_train/img_000014_frame_00008162.png	26914134	26	23	2
 bees/labeled-data/bees_train/img_000177_frame_00071466.png	28792155	21	20	1
 bees/labeled-data/bees_val/img_000006_frame_00086640.png	25630152	24	23	1
 bees/labeled-data/bees_train/img_000529_frame_00099965.png	29596077	21	20	1
@@ -479,10 +479,10 @@ bees/labeled-data/bees_train/img_000151_frame_00116308.png	24917224	25	22	2
 bees/labeled-data/bees_val/img_000032_frame_00047907.png	28741440	21	20	1
 bees/labeled-data/bees_train/img_000221_frame_00138644.png	24880548	21	20	1
 bees/labeled-data/bees_train/img_000639_frame_00050099.png	29385363	21	20	1
-bees/labeled-data/bees_train/img_000063_frame_00117350.png	22911735	21	20	1
+bees/labeled-data/bees_train/img_000063_frame_00117350.png	24002770	22	21	1
 bees/labeled-data/bees_train/img_000251_frame_00104313.png	28209132	21	20	1
 bees/labeled-data/bees_train/img_000579_frame_00014841.png	24962343	21	20	1
-bees/labeled-data/bees_val/img_000024_frame_00027939.png	24947559	21	20	1
+bees/labeled-data/bees_val/img_000024_frame_00027939.png	26135538	22	21	1
 bees/labeled-data/bees_train/img_000514_frame_00119958.png	24622731	21	20	1
 bees/labeled-data/bees_val/img_000000_frame_00066954.png	33091656	24	23	1
 bees/labeled-data/bees_train/img_000069_frame_00092248.png	29536626	21	20	1
@@ -520,7 +520,7 @@ bees/labeled-data/bees_train/img_000528_frame_00167217.png	28558152	21	20	1
 bees/labeled-data/bees_val/img_000076_frame_00046788.png	27566826	21	20	1
 bees/labeled-data/bees_train/img_000268_frame_00055918.png	29632701	21	20	1
 bees/labeled-data/bees_train/img_000129_frame_00008989.png	24583167	21	20	1
-bees/labeled-data/bees_train/img_000384_frame_00028151.png	25349709	21	20	1
+bees/labeled-data/bees_train/img_000384_frame_00028151.png	26556838	22	21	1
 bees/labeled-data/bees_train/img_000316_frame_00166322.png	28597590	21	20	1
 bees/labeled-data/bees_val/img_000016_frame_00023564.png	24212055	21	20	1
 bees/labeled-data/bees_train/img_000570_frame_00162155.png	20455974	21	20	1
@@ -558,10 +558,10 @@ bees/labeled-data/bees_train/img_000594_frame_00062161.png	24595851	21	20	1
 bees/labeled-data/bees_train/img_000169_frame_00088939.png	24638922	21	20	1
 bees/labeled-data/bees_train/img_000617_frame_00031512.png	20359122	21	20	1
 bees/labeled-data/bees_train/img_000085_frame_00112368.png	24530394	21	20	1
-bees/labeled-data/bees_train/img_000353_frame_00107471.png	24846234	21	20	1
+bees/labeled-data/bees_train/img_000353_frame_00107471.png	26029388	22	21	1
 bees/labeled-data/bees_train/img_000217_frame_00141023.png	27283704	21	20	1
 bees/labeled-data/bees_train/img_000257_frame_00009837.png	22225497	21	20	1
-bees/labeled-data/bees_train/img_000154_frame_00000602.png	24951297	21	20	1
+bees/labeled-data/bees_train/img_000154_frame_00000602.png	26139454	22	21	1
 bees/labeled-data/bees_train/img_000202_frame_00169099.png	28485198	21	20	1
 bees/labeled-data/bees_train/img_000454_frame_00138184.png	29069271	21	20	1
 bees/labeled-data/bees_train/img_000584_frame_00036181.png	29271648	21	20	1
@@ -597,7 +597,7 @@ bees/labeled-data/bees_train/img_000057_frame_00146039.png	27654354	21	20	1
 bees/labeled-data/bees_train/img_000543_frame_00136026.png	24801924	21	20	1
 bees/labeled-data/bees_train/img_000477_frame_00119958.png	28646184	21	20	1
 bees/labeled-data/bees_train/img_000535_frame_00022476.png	29745471	21	20	1
-bees/labeled-data/bees_train/img_000143_frame_00103234.png	24837477	21	20	1
+bees/labeled-data/bees_train/img_000143_frame_00103234.png	26020214	22	21	1
 bees/labeled-data/bees_train/img_000293_frame_00071493.png	29015553	21	20	1
 bees/labeled-data/bees_train/img_000484_frame_00023465.png	24650157	21	20	1
 bees/labeled-data/bees_train/img_000482_frame_00135793.png	24200631	21	20	1
@@ -617,7 +617,7 @@ bees/labeled-data/bees_train/img_000284_frame_00131028.png	24227826	21	20	1
 bees/labeled-data/bees_train/img_000492_frame_00039986.png	20379723	21	20	1
 bees/labeled-data/bees_train/img_000023_frame_00075878.png	28799295	21	20	1
 bees/labeled-data/bees_train/img_000558_frame_00138808.png	24332952	21	20	1
-bees/labeled-data/bees_train/img_000091_frame_00045410.png	29447439	21	20	1
+bees/labeled-data/bees_train/img_000091_frame_00045410.png	30849698	22	21	1
 bees/labeled-data/bees_train/img_000073_frame_00011016.png	27177087	21	20	1
 bees/labeled-data/bees_train/img_000629_frame_00026399.png	24504144	21	20	1
 bees/labeled-data/bees_train/img_000296_frame_00151199.png	29367765	21	20	1
@@ -628,7 +628,7 @@ bees/labeled-data/bees_train/img_000362_frame_00048992.png	22412964	21	20	1
 bees/labeled-data/bees_train/img_000029_frame_00089908.png	28385259	21	20	1
 bees/labeled-data/bees_train/img_000299_frame_00046501.png	28158606	21	20	1
 bees/labeled-data/bees_train/img_000631_frame_00075214.png	24897222	21	20	1
-bees/labeled-data/bees_train/img_000566_frame_00012937.png	29483706	21	20	1
+bees/labeled-data/bees_train/img_000566_frame_00012937.png	30887692	22	21	1
 bees/labeled-data/bees_train/img_000539_frame_00110687.png	28845369	21	20	1
 bees/labeled-data/bees_train/img_000637_frame_00163886.png	28226436	21	20	1
 bees/labeled-data/bees_train/img_000136_frame_00153555.png	28696752	21	20	1
@@ -650,7 +650,7 @@ bees/labeled-data/bees_train/img_000469_frame_00019993.png	29212764	21	20	1
 bees/labeled-data/bees_train/img_000312_frame_00044162.png	28785267	21	20	1
 bees/labeled-data/bees_train/img_000475_frame_00150891.png	24314724	21	20	1
 bees/labeled-data/bees_train/img_000333_frame_00084368.png	24188346	21	20	1
-bees/labeled-data/bees_train/img_000556_frame_00011986.png	29309469	21	20	1
+bees/labeled-data/bees_train/img_000556_frame_00011986.png	30705158	22	21	1
 bees/labeled-data/bees_train/img_000028_frame_00122832.png	29360709	21	20	1
 bees/labeled-data/bees_train/img_000097_frame_00105836.png	28125027	21	20	1
 bees/labeled-data/bees_train/img_000168_frame_00006308.png	22032654	21	20	1
@@ -666,9 +666,9 @@ bees/labeled-data/bees_train/img_000561_frame_00031666.png	24230493	21	20	1
 bees/labeled-data/bees_val/img_000073_frame_00099965.png	28779408	21	20	1
 bees/labeled-data/bees_train/img_000123_frame_00160604.png	28956039	21	20	1
 bees/labeled-data/bees_train/img_000307_frame_00124924.png	24374847	21	20	1
-bees/labeled-data/bees_train/img_000193_frame_00027237.png	24992016	21	20	1
+bees/labeled-data/bees_train/img_000193_frame_00027237.png	26182112	22	21	1
 bees/labeled-data/bees_train/img_000401_frame_00158334.png	27849192	21	20	1
-bees/labeled-data/bees_train/img_000304_frame_00158764.png	24519789	21	20	1
+bees/labeled-data/bees_train/img_000304_frame_00158764.png	25687398	22	21	1
 bees/labeled-data/bees_train/img_000081_frame_00108330.png	28502460	21	20	1
 bees/labeled-data/bees_train/img_000560_frame_00020482.png	21833889	21	20	1
 bees/labeled-data/bees_train/img_000336_frame_00110583.png	28508949	21	20	1
